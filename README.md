@@ -1,6 +1,8 @@
-# Selah
-
-> *Pause. Reflect. Remember. A peaceful personal sermon journal and Bible study notebook.*
+<div align="center">
+  <img src="public/favicon.svg" alt="Selah" width="110" />
+  <h1>Selah</h1>
+  <p><em>Pause. Reflect. Remember. A peaceful personal sermon journal and Bible study notebook.</em></p>
+</div>
 
 Selah is an offline-first sermon notebook and Bible study companion designed to help you capture sermons, attach scripture passages, photograph and OCR slides, and export your reflections—available on both web and Android.
 
@@ -14,6 +16,12 @@ Selah is an offline-first sermon notebook and Bible study companion designed to 
 - **Distraction-Free Service Reader** — Revisit past sermons and linked scriptures in a clean reading view.
 - **PDF Export & Sharing** — Export sermon notes to formatted PDFs and share them directly from your device.
 - **Local SQLite Storage & ZIP Backups** — Stores everything locally (`sql.js` on web, Capacitor SQLite on Android) with full backup/restore support.
+
+### Brand & Mobile Assets
+
+| Web Icon | Android Launcher | Android Splash |
+| :---: | :---: | :---: |
+| <img src="public/favicon.svg" alt="Selah Icon" width="84" /> | <img src="android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png" alt="Selah Android Icon" width="84" /> | <img src="android/app/src/main/res/drawable/splash.png" alt="Selah Splash" width="160" /> |
 
 ---
 
