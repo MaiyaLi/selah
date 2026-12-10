@@ -17,6 +17,12 @@ Selah is an offline-first sermon notebook and Bible study companion designed to 
 - **PDF Export & Sharing** — Export sermon notes to formatted PDFs and share them directly from your device.
 - **Local SQLite Storage & ZIP Backups** — Stores everything locally (`sql.js` on web, Capacitor SQLite on Android) with full backup/restore support.
 
+### Screenshots
+
+| Home | Sermons | Offline Bible | Settings |
+| :---: | :---: | :---: | :---: |
+| <img src="docs/screenshots/home.png" alt="Selah Home" width="190" /> | <img src="docs/screenshots/sermons.png" alt="Selah Sermons" width="190" /> | <img src="docs/screenshots/bible.png" alt="Selah Offline Bible" width="190" /> | <img src="docs/screenshots/settings.png" alt="Selah Settings" width="190" /> |
+
 ### Brand & Mobile Assets
 
 | Web Icon | Android Launcher | Android Splash |
