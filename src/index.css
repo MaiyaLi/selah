@@ -1,0 +1,81 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  :root {
+    --selah-canvas: #F4F0E8;
+    --selah-surface: #FAF7F2;
+    --selah-subtle: #E5DCCB;
+    --selah-border: #DDD3C1;
+    --selah-ink: #34332E;
+    --selah-ink-secondary: #666158;
+    --selah-ink-muted: #827663;
+    --selah-sage: #45594B;
+    --selah-sage-hover: #38493D;
+    --selah-sage-ink: #F4F0E8;
+    --selah-sage-soft: rgba(69, 89, 75, 0.10);
+    --selah-danger: #9B3B34;
+    --selah-danger-soft: rgba(155, 59, 52, 0.10);
+    --selah-warning: #8C6226;
+    --selah-warning-soft: rgba(140, 98, 38, 0.11);
+  }
+
+  .dark {
+    --selah-canvas: #1A1916;
+    --selah-surface: #23221E;
+    --selah-subtle: #2E2C27;
+    --selah-border: #38352F;
+    --selah-ink: #EAE4D8;
+    --selah-ink-secondary: #ABA497;
+    --selah-ink-muted: #B0A38E;
+    --selah-sage: #56705E;
+    --selah-sage-hover: #64816D;
+    --selah-sage-ink: #F4F0E8;
+    --selah-sage-soft: rgba(107, 135, 115, 0.18);
+    --selah-danger: #D87770;
+    --selah-danger-soft: rgba(216, 119, 112, 0.15);
+    --selah-warning: #D4A662;
+    --selah-warning-soft: rgba(212, 166, 98, 0.16);
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: var(--selah-canvas);
+    color: var(--selah-ink);
+    -webkit-tap-highlight-color: transparent;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: var(--selah-canvas);
+    color: var(--selah-ink);
+    min-height: 100dvh;
+    margin: 0;
+    overflow-x: hidden;
+  }
+
+  .dark body {
+    letter-spacing: 0.005em;
+  }
+}
+
+.font-serif-journal {
+  font-family: 'Fraunces', Georgia, 'Times New Roman', serif;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

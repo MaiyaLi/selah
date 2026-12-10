@@ -1,0 +1,6 @@
+{
+  "name": "Selah",
+  "description": "Pause. Reflect. Remember. A peaceful personal sermon journal and Bible study notebook.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

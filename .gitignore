@@ -1,0 +1,35 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Android local & generated files
+android/.gradle/
+android/local.properties
+android/**/build/
+android/.idea/
+android/capacitor-cordova-android-plugins/
+android/app/src/main/assets/
+
+# Android signing credentials & Firebase config
+*.jks
+*.keystore
+key.properties
+keystore.properties
+google-services.json
+*.pem
+*.p12
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE / Agent / AI Studio temporary artifacts
+.idea/
+.aistudio/
+.gemini/
