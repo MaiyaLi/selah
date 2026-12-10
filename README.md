@@ -1,20 +1,57 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Selah
 
-# Run and deploy your AI Studio app
+> *Pause. Reflect. Remember. A peaceful personal sermon journal and Bible study notebook.*
 
-This contains everything you need to run your app locally.
+Selah is an offline-first sermon notebook and Bible study companion designed to help you capture sermons, attach scripture passages, photograph and OCR slides, and export your reflections—available on both web and Android.
 
-View your app in AI Studio: https://ai.studio/apps/49f9af35-2f82-431c-b1eb-ee0d019fa7a4
+---
 
-## Run Locally
+## Features
 
-**Prerequisites:**  Node.js
+- **Structured Sermon & Service Journal** — Organize sermons by service and preacher with dedicated sections for lessons, additional teachings, personal reflections, and automatic saving.
+- **Offline Bible & Scripture Picker** — Read and link passages directly from bundled offline Bible translations (`KJV`, `ASV`, `WEB`, and Tagalog `ADB`).
+- **Slide Capture & On-Device OCR** — Snap or import sermon slides with your camera, inspect them in the slide viewer, and extract slide text using ML Kit text recognition.
+- **Distraction-Free Service Reader** — Revisit past sermons and linked scriptures in a clean reading view.
+- **PDF Export & Sharing** — Export sermon notes to formatted PDFs and share them directly from your device.
+- **Local SQLite Storage & ZIP Backups** — Stores everything locally (`sql.js` on web, Capacitor SQLite on Android) with full backup/restore support.
 
+---
+
+## Tech Stack
+
+- **Frontend:** React 19, TypeScript, React Router, Vite, Tailwind CSS
+- **Database:** SQLite (`@capacitor-community/sqlite` on Android, `sql.js` on web)
+- **Native & Utilities:** Capacitor (Camera, Filesystem, Share, ML Kit Text Recognition), jsPDF, JSZip, Zod
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v18+ recommended)
+- npm
+
+### Run Locally
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. *(Optional)* Copy `.env.example` to `.env.local` if you need custom environment variables:
+   ```bash
+   cp .env.example .env.local
+   ```
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+### Build & Android Sync
+
+```bash
+npm run build
+npm run android:sync
+```
+
+For Android setup details, see [docs/ANDROID_INTEGRATION.md](docs/ANDROID_INTEGRATION.md).
